@@ -14,7 +14,7 @@ Tema 8, Ujian Akhir Semester Pemrograman Berorientasi Objek (SYS61516), Semester
 | 1 | [Muhammad Tammam Alkhairi] | [2510631250039] |
 | 2 | [Cep Wildan Yanfa] | [2510631250057] |
 
-Dosen pengampu: Taufik Ridwan
+Dosen pengampu: Taufik Ridwan M.T
 Program Studi S1 Sistem Informasi, Fakultas Ilmu Komputer, Universitas Singaperbangsa Karawang
 
 ## Deskripsi Aplikasi
@@ -95,7 +95,6 @@ Aplikasi memakai font Manrope bila berkas `Manrope-Regular.ttf` dan `Manrope-Bol
 |-- docs/           laporan akhir (PDF dan DOCX) dan gambar class diagram
 |-- release/        KosManagementSystem.jar dan lib/ (runnable JAR)
 |-- images/         foto jenis kamar
-`-- lib/            driver JDBC untuk kompilasi dari kode sumber
 ```
 
 ## Pengujian
