@@ -1,7 +1,8 @@
 # Kos Management System
 
 **Sistem Reservasi dan Pengelolaan Manajemen Kos-Kosan**
-Tema 8, Ujian Akhir Semester Pemrograman Berorientasi Objek (SYS61516), Semester Gasal 2026/2027
+Tema 8, Ujian Akhir Semester Pemrograman Berorientasi Objek (SYS61516), 
+Semester Gasal 2026/2027
 
 ## Identitas Kelompok
 
